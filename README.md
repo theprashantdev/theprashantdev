@@ -1,182 +1,104 @@
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║   PRASHANT RAJ  //  AI SYSTEMS ENGINEER                         ║
-║   Building AI that can justify itself                           ║
-║   Audit-Native • Governance-First • Production-Ready            ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
-```
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Prashant+Raj+%F0%9F%91%8B;Full-Stack+Engineer+%7C+AI+Builder;I+ship+real+products+that+solve+real+problems;Python+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js)](https://github.com/theprashantdev)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00FFB3&center=true&vCenter=true&width=700&lines=AI+Systems+Engineer;Governance+%2B+AI+Execution+Specialist;I+build+AI+that+can+be+audited%2C+traced%2C+justified)](https://github.com/theprashantdev)
-
-<img src="https://komarev.com/ghpvc/?username=theprashantdev&color=00FFB3&style=flat-square&label=PROFILE+VIEWS" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=theprashantdev&color=58A6FF&style=flat-square&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## The Niche Nobody Owns
+## About Me
 
-> Most engineers build AI that *works*.
-> I build AI that *explains itself*.
+I'm a self-taught full-stack engineer and AI builder from India. I don't just write code — I engineer systems that solve hard, specific problems end-to-end. From designing scalable APIs to integrating LLMs into real products, I care about one thing: **does it actually work in production?**
 
-There's a gap in the AI ecosystem that nobody has properly solved: **AI systems that can justify their own decisions under scrutiny.** When an auditor asks *why did the system decide X?* — most AI products return silence. I specialize in the infrastructure layer that makes AI accountable, traceable, and audit-ready.
-
-This isn't theoretical. It comes from deeply understanding how real organizations fail when ownership, decision logic, and escalation paths are never made explicit — whether in enterprise workflows or in AI pipelines.
-
----
-
-## Architecture of My Work
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    CORE SPECIALIZATION MAP                      │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│   INPUT                PROCESSING              OUTPUT           │
-│   ─────────            ──────────              ──────           │
-│   Broken               Decision Audit          Traceable        │
-│   Workflows    ──►     Engine           ──►    AI Systems       │
-│                        + Escalation            + Audit Logs     │
-│                        Protocol               + Justification   │
-│                        + Governance            Reports          │
-│                        Layer                                    │
-│                                                                 │
-│   LANGUAGES:  Python • JavaScript • TypeScript • SQL            │
-│   INFRA:      Node.js • Express • PostgreSQL • Redis            │
-│   AI LAYER:   OpenRouter • LangChain • Custom Eval Pipelines    │
-│   DEPLOY:     Vercel • GitHub Actions • Docker                  │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
-```
+- 🔭 Currently building: AI-native developer tools and backend infrastructure
+- 🌱 Deep diving: distributed systems, LLM pipelines, real-time architectures
+- 💬 Ask me about: Python, TypeScript, FastAPI, React, system design, AI integration
+- 📫 Reach me: [itzishantofficial@gmail.com](mailto:itzishantofficial@gmail.com)
+- ⚡ I build fast. I document well. I ship.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### 🔴 Tier 1 — Flagship Systems
-
-| Project | What It Solves | Stack | Status |
-|---------|---------------|-------|--------|
-| [**decision-audit-engine**](https://github.com/theprashantdev/decision-audit-engine) | Every AI decision logged with reasoning, confidence, escalation trigger | Python, PostgreSQL, FastAPI | ✅ Live |
-| [**escalation-protocol-sdk**](https://github.com/theprashantdev/escalation-protocol-sdk) | SDK: define *when* AI must pause and hand off to a human | TypeScript, Node.js | ✅ Live |
-| [**workflow-trace-ai**](https://github.com/theprashantdev/workflow-trace-ai) | Reconstructs broken workflows from logs, produces gap analysis | Python, OpenRouter API | ✅ Live |
-
-### 🟡 Tier 2 — Infrastructure & Tooling
-
-| Project | What It Solves | Stack | Status |
-|---------|---------------|-------|--------|
-| [**prompt-accountability-layer**](https://github.com/theprashantdev/prompt-accountability-layer) | Middleware: wraps any LLM call with logging + rollback | TypeScript, Redis | ✅ Live |
-| [**ai-governance-dashboard**](https://github.com/theprashantdev/ai-governance-dashboard) | Visual dashboard: AI decision logs, anomalies, override events | React, Node.js, Chart.js | ✅ Live |
-| [**control-flow-simulator**](https://github.com/theprashantdev/control-flow-simulator) | Simulates SOX/ICFR-style control checks on AI pipelines | Python, FastAPI | ✅ Live |
-
-### 🟢 Tier 3 — Applied Products
-
-| Project | What It Solves | Stack | Status |
-|---------|---------------|-------|--------|
-| [**codevault-ai**](https://github.com/theprashantdev/codevault-ai) | AI-powered code storage, search, and analysis platform | HTML, JS, OpenRouter | ✅ [Live Demo](https://codevault-ai-nu.vercel.app) |
-| [**ai-code-benchmark-evaluator**](https://github.com/theprashantdev/ai-code-benchmark-evaluator) | Evaluate AI-generated Python code for correctness + edge cases | Python | ✅ Live |
+| # | Project | Description | Stack | Live |
+|---|---------|-------------|-------|------|
+| 1 | [**SmartMeet AI**](https://github.com/theprashantdev/smartmeet-ai) | AI meeting assistant: transcribes, extracts action items, assigns owners, sends summaries | Python, Whisper, FastAPI, React | [Demo](https://github.com/theprashantdev/smartmeet-ai) |
+| 2 | [**CodeReview Bot**](https://github.com/theprashantdev/codereview-bot) | GitHub App that auto-reviews PRs: detects bugs, security issues, and style violations | TypeScript, Node.js, OpenRouter API | [Demo](https://github.com/theprashantdev/codereview-bot) |
+| 3 | [**DevPulse**](https://github.com/theprashantdev/devpulse) | Real-time developer productivity dashboard — commit velocity, focus time, burnout signals | React, Node.js, WebSocket, PostgreSQL | [Demo](https://github.com/theprashantdev/devpulse) |
+| 4 | [**SQLMind**](https://github.com/theprashantdev/sqlmind) | Natural language → SQL query engine. Describe data you need, get optimized SQL + results | Python, FastAPI, LangChain, PostgreSQL | [Demo](https://github.com/theprashantdev/sqlmind) |
+| 5 | [**PatchGuard**](https://github.com/theprashantdev/patchguard) | Monitors open-source dependencies for CVEs, auto-generates patch PRs | Python, GitHub API, FastAPI | [Demo](https://github.com/theprashantdev/patchguard) |
+| 6 | [**codevault-ai**](https://github.com/theprashantdev/codevault-ai) | AI-powered code snippet manager with semantic search and smart tagging | HTML, JS, OpenRouter API | [Live ↗](https://codevault-ai-nu.vercel.app) |
 
 ---
 
-## What Makes This Different
-
-```python
-# Most AI engineers build this:
-def ai_decide(input):
-    return model.predict(input)  # black box
-
-# I build this:
-def ai_decide(input, context):
-    decision = model.predict(input)
-    audit_log.record({
-        "input": input,
-        "decision": decision,
-        "confidence": decision.confidence,
-        "reasoning_trace": decision.trace,
-        "escalation_required": decision.confidence < THRESHOLD,
-        "timestamp": now(),
-        "reviewable_by": context.assigned_reviewer
-    })
-    if decision.confidence < THRESHOLD:
-        return escalation_protocol.trigger(decision, context)
-    return decision
-```
-
-The difference between a system that *works* and a system that *survives scrutiny*.
-
----
-
-## Philosophy
-
-> **"The moment of failure is not when the system breaks.**
-> **It's when nobody in the room can explain why it decided what it decided."**
-
-I build systems designed to survive that moment.
-
-Three principles behind every project I ship:
-1. **Explainability is not optional** — every decision must have a traceable reasoning chain
-2. **Escalation is a feature, not a failure** — knowing when to pause and hand off to a human is intelligence
-3. **Governance precedes scale** — a system that works but can't be audited is a liability, not an asset
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=theprashantdev&show_icons=true&theme=dark&bg_color=0D1117&title_color=00FFB3&icon_color=00FFB3&text_color=FFFFFF&border_color=00FFB3&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=theprashantdev&layout=compact&theme=dark&bg_color=0D1117&title_color=00FFB3&text_color=FFFFFF&border_color=00FFB3)
-
-</div>
-
----
-
-## Stack
+## 🛠 Tech Stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FFB3)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FFB3)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=00FFB3)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00FFB3)
 
-**Backend & AI**
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=00FFB3)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=00FFB3)
-![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=chainlink&logoColor=00FFB3)
-![OpenRouter](https://img.shields.io/badge/OpenRouter_API-0D1117?style=flat-square&logo=openai&logoColor=00FFB3)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=58A6FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=58A6FF)
 
-**Infrastructure**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=00FFB3)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=00FFB3)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=00FFB3)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=00FFB3)
+**Frontend**
+
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=58A6FF)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=next.js&logoColor=58A6FF)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-0D1117?style=flat-square&logo=tailwindcss&logoColor=58A6FF)
+
+**Backend & APIs**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=58A6FF)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=58A6FF)
+![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=58A6FF)
+![WebSocket](https://img.shields.io/badge/WebSocket-0D1117?style=flat-square&logo=socket.io&logoColor=58A6FF)
+
+**AI / ML**
+
+![OpenAI](https://img.shields.io/badge/OpenRouter_API-0D1117?style=flat-square&logo=openai&logoColor=58A6FF)
+![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=chainlink&logoColor=58A6FF)
+![Whisper](https://img.shields.io/badge/Whisper_ASR-0D1117?style=flat-square&logo=openai&logoColor=58A6FF)
+
+**Databases & Infra**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=58A6FF)
+![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=58A6FF)
+![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=58A6FF)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=58A6FF)
+![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)
 
 ---
 
-## Connect
+## 📊 GitHub Stats
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FFB3)](https://linkedin.com/in/theprashantdev)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FFB3)](https://github.com/theprashantdev)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FFB3)](mailto:itzishantofficial@gmail.com)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=theprashantdev&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D)
 
-**Open to:** Remote roles • Enterprise AI consulting • Collaboration on governance-layer AI systems
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=theprashantdev&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=theprashantdev&theme=github-dark-blue&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
+
+</div>
+
+---
+
+## 🤝 Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://linkedin.com/in/theprashantdev)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:itzishantofficial@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://theprashantdev.github.io/ai-terminal-portfolio)
+
+**Open to:** Full-time roles · Remote contracts · Interesting open-source collabs
 
 </div>
 
 ---
 
 <div align="center">
-
-```
-"I don't just build AI. I build AI that can be held accountable."
-— theprashantdev
-```
-
+<sub>"Ship it. Learn from it. Ship it better." — theprashantdev</sub>
 </div>
