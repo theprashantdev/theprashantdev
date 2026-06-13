@@ -1,104 +1,94 @@
-<div align="center">
+# Prashant Raj | AI Systems Engineer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Prashant+Raj+%F0%9F%91%8B;Full-Stack+Engineer+%7C+AI+Builder;I+ship+real+products+that+solve+real+problems;Python+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js)](https://github.com/theprashantdev)
-
-<img src="https://komarev.com/ghpvc/?username=theprashantdev&color=58A6FF&style=flat-square&label=PROFILE+VIEWS" />
-
-</div>
+**Building AI systems that can justify their decisions under audit scrutiny.**  
+Specializing in workflow reconstruction, decision audit trails, and AI governance infrastructure.
 
 ---
 
-## About Me
+## 🎯 What I Build
 
-I'm a self-taught full-stack engineer and AI builder from India. I don't just write code — I engineer systems that solve hard, specific problems end-to-end. From designing scalable APIs to integrating LLMs into real products, I care about one thing: **does it actually work in production?**
+I focus on the intersection of **AI capabilities** and **enterprise accountability** — systems that don't just work, but can prove *why* they work:
 
-- 🔭 Currently building: AI-native developer tools and backend infrastructure
-- 🌱 Deep diving: distributed systems, LLM pipelines, real-time architectures
-- 💬 Ask me about: Python, TypeScript, FastAPI, React, system design, AI integration
-- 📫 Reach me: [itzishantofficial@gmail.com](mailto:itzishantofficial@gmail.com)
-- ⚡ I build fast. I document well. I ship.
+- **Decision Audit Engines** — Every AI decision logged with reasoning chains, confidence scores, and automatic escalation triggers
+- **Workflow Reconstruction Tools** — Reverse-engineer broken processes by analyzing logs, gaps, and execution traces  
+- **SQL Query Generators** — Natural language to optimized SQL across PostgreSQL, MySQL, SQLite
+- **Code Review Automation** — AI-powered PR analysis detecting bugs, security flaws, and style violations
+- **Meeting Intelligence** — Audio transcription → action items → decision logs → email summaries
 
----
-
-## 🚀 Featured Projects
-
-| # | Project | Description | Stack | Live |
-|---|---------|-------------|-------|------|
-| 1 | [**SmartMeet AI**](https://github.com/theprashantdev/smartmeet-ai) | AI meeting assistant: transcribes, extracts action items, assigns owners, sends summaries | Python, Whisper, FastAPI, React | [Demo](https://github.com/theprashantdev/smartmeet-ai) |
-| 2 | [**CodeReview Bot**](https://github.com/theprashantdev/codereview-bot) | GitHub App that auto-reviews PRs: detects bugs, security issues, and style violations | TypeScript, Node.js, OpenRouter API | [Demo](https://github.com/theprashantdev/codereview-bot) |
-| 3 | [**DevPulse**](https://github.com/theprashantdev/devpulse) | Real-time developer productivity dashboard — commit velocity, focus time, burnout signals | React, Node.js, WebSocket, PostgreSQL | [Demo](https://github.com/theprashantdev/devpulse) |
-| 4 | [**SQLMind**](https://github.com/theprashantdev/sqlmind) | Natural language → SQL query engine. Describe data you need, get optimized SQL + results | Python, FastAPI, LangChain, PostgreSQL | [Demo](https://github.com/theprashantdev/sqlmind) |
-| 5 | [**PatchGuard**](https://github.com/theprashantdev/patchguard) | Monitors open-source dependencies for CVEs, auto-generates patch PRs | Python, GitHub API, FastAPI | [Demo](https://github.com/theprashantdev/patchguard) |
-| 6 | [**codevault-ai**](https://github.com/theprashantdev/codevault-ai) | AI-powered code snippet manager with semantic search and smart tagging | HTML, JS, OpenRouter API | [Live ↗](https://codevault-ai-nu.vercel.app) |
+Every project is designed to solve real problems, not just demonstrate tech.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=58A6FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=58A6FF)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=58A6FF)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=next.js&logoColor=58A6FF)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-0D1117?style=flat-square&logo=tailwindcss&logoColor=58A6FF)
-
-**Backend & APIs**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=58A6FF)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=58A6FF)
-![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=58A6FF)
-![WebSocket](https://img.shields.io/badge/WebSocket-0D1117?style=flat-square&logo=socket.io&logoColor=58A6FF)
-
-**AI / ML**
-
-![OpenAI](https://img.shields.io/badge/OpenRouter_API-0D1117?style=flat-square&logo=openai&logoColor=58A6FF)
-![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=chainlink&logoColor=58A6FF)
-![Whisper](https://img.shields.io/badge/Whisper_ASR-0D1117?style=flat-square&logo=openai&logoColor=58A6FF)
-
-**Databases & Infra**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=58A6FF)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=58A6FF)
-![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=58A6FF)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=58A6FF)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)
+**Languages:** Python • JavaScript/TypeScript • SQL • HTML/CSS  
+**AI/ML:** OpenRouter API • GPT-4 • Whisper • LangChain  
+**Backend:** FastAPI • Node.js • Express  
+**Frontend:** React • Vanilla JS • Modern CSS  
+**Databases:** PostgreSQL • MySQL • SQLite  
+**DevOps:** GitHub Actions • Vercel • Docker  
+**Specializations:** Audit trail design • Workflow analysis • Control flow simulation
 
 ---
 
-## 📊 GitHub Stats
+## 📌 Featured Projects
 
-<div align="center">
+### 🔍 [decision-audit-engine](https://github.com/theprashantdev/decision-audit-engine)
+Production-grade AI decision logging system. Every LLM call creates a traceable audit trail with reasoning chain, confidence scores, and automated escalation logic. Built for enterprise AI accountability.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=theprashantdev&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=theprashantdev&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=theprashantdev&theme=github-dark-blue&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
-
-</div>
+**Tech:** Python • FastAPI • SQLite • OpenRouter API
 
 ---
 
-## 🤝 Connect
+### 🔮 [sqlmind](https://github.com/theprashantdev/sqlmind)
+Describe the data you need in plain English → get optimized SQL queries. Supports PostgreSQL, MySQL, SQLite, and MSSQL. Includes query execution and result visualization.
 
-<div align="center">
+**Tech:** JavaScript • OpenRouter API • SQL  
+<!-- **[Live Demo ↗](https://theprashantdev.github.io/sqlmind)** -->
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://linkedin.com/in/theprashantdev)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:itzishantofficial@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://theprashantdev.github.io/ai-terminal-portfolio)
+---
 
-**Open to:** Full-time roles · Remote contracts · Interesting open-source collabs
+### 🤖 [codereview-bot](https://github.com/theprashantdev/codereview-bot)
+GitHub App that automatically reviews every pull request: detects bugs, security issues, performance problems, and style violations. Install once, review forever.
 
-</div>
+**Tech:** TypeScript • GitHub API • OpenRouter API
+
+---
+
+### 🎤 [smartmeet-ai](https://github.com/theprashantdev/smartmeet-ai)
+AI meeting assistant: transcribes audio → extracts action items with owners → detects decisions → emails structured summary. No more manual meeting notes.
+
+**Tech:** Python • Whisper • FastAPI • React
+
+---
+
+### 💾 [codevault-ai](https://github.com/theprashantdev/codevault-ai)
+AI-powered code snippet manager with semantic search and smart tagging. Store, search, and retrieve code snippets using natural language.
+
+**Tech:** HTML • JavaScript • OpenRouter API  
+**[Live Demo ↗](https://codevault-ai-nu.vercel.app/)**
+
+---
+
+## 🧠 Philosophy
+
+Most GitHub profiles show *what* you can build. Mine shows *how you think about building it*:
+
+- **Audit-first design:** Every system should be able to explain itself
+- **Real problems only:** No toy projects or tutorials — everything solves a specific pain point
+- **Production-ready code:** Proper error handling, logging, edge case coverage
+- **Documentation matters:** READMEs are product marketing, not afterthoughts
+
+---
+
+##  📫 Connect
+
+**GitHub:** [@theprashantdev](https://github.com/theprashantdev)  
+**LinkedIn:** [Prashant Raj](https://linkedin.com/in/theprashantdev)  
+**Location:** Patna, Bihar, India  
 
 ---
 
 <div align="center">
-<sub>"Ship it. Learn from it. Ship it better." — theprashantdev</sub>
+  <img src="https://komarev.com/ghpvc/?username=theprashantdev&color=5865F2&style=flat-square&label=Profile+Views" />
 </div>
