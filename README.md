@@ -1,94 +1,99 @@
-# Prashant Raj | AI Systems Engineer
+# Prashant Raj — AI Systems Engineer
 
-**Building AI systems that can justify their decisions under audit scrutiny.**  
-Specializing in workflow reconstruction, decision audit trails, and AI governance infrastructure.
+**Building AI systems that can justify their decisions under audit scrutiny.**
 
----
-
-## 🎯 What I Build
-
-I focus on the intersection of **AI capabilities** and **enterprise accountability** — systems that don't just work, but can prove *why* they work:
-
-- **Decision Audit Engines** — Every AI decision logged with reasoning chains, confidence scores, and automatic escalation triggers
-- **Workflow Reconstruction Tools** — Reverse-engineer broken processes by analyzing logs, gaps, and execution traces  
-- **SQL Query Generators** — Natural language to optimized SQL across PostgreSQL, MySQL, SQLite
-- **Code Review Automation** — AI-powered PR analysis detecting bugs, security flaws, and style violations
-- **Meeting Intelligence** — Audio transcription → action items → decision logs → email summaries
-
-Every project is designed to solve real problems, not just demonstrate tech.
+I work at the intersection of AI capabilities and enterprise accountability — systems that don't just produce output, but prove *why* they produced it.
 
 ---
 
-## 🛠️ Tech Stack
+## What I Build
 
-**Languages:** Python • JavaScript/TypeScript • SQL • HTML/CSS  
-**AI/ML:** OpenRouter API • GPT-4 • Whisper • LangChain  
-**Backend:** FastAPI • Node.js • Express  
-**Frontend:** React • Vanilla JS • Modern CSS  
-**Databases:** PostgreSQL • MySQL • SQLite  
-**DevOps:** GitHub Actions • Vercel • Docker  
-**Specializations:** Audit trail design • Workflow analysis • Control flow simulation
+- **Decision Audit Engines** — Every LLM call logged with reasoning chains, confidence scores, SHA-256 hash-chained records, and auto-escalation for low-confidence decisions
+- **Natural Language → SQL** — Schema introspection, SQL generation, read-only safety validation, live query execution
+- **Code Review Automation** — GitHub App that reviews every PR: bugs, security issues, performance problems
+- **Meeting Intelligence** — Audio → transcript → action items with owners → decisions → email summary
+- **Code Evaluation** — Multi-model AI scoring across correctness, performance, and edge case handling
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-### 🔍 [decision-audit-engine](https://github.com/theprashantdev/decision-audit-engine)
-Production-grade AI decision logging system. Every LLM call creates a traceable audit trail with reasoning chain, confidence scores, and automated escalation logic. Built for enterprise AI accountability.
+### [decision-audit-engine](https://github.com/theprashantdev/decision-audit-engine)
+[![CI](https://github.com/theprashantdev/decision-audit-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/theprashantdev/decision-audit-engine/actions/workflows/ci.yml)
 
-**Tech:** Python • FastAPI • SQLite • OpenRouter API
+Production-grade AI decision logging system. Every LLM call produces a traceable audit record: structured decision, confidence score, reasoning trace, SHA-256 hash chained to the previous entry, and automatic escalation when confidence falls below threshold.
 
----
-
-### 🔮 [sqlmind](https://github.com/theprashantdev/sqlmind)
-Describe the data you need in plain English → get optimized SQL queries. Supports PostgreSQL, MySQL, SQLite, and MSSQL. Includes query execution and result visualization.
-
-**Tech:** JavaScript • OpenRouter API • SQL  
-<!-- **[Live Demo ↗](https://theprashantdev.github.io/sqlmind)** -->
+`Python` `FastAPI` `SQLAlchemy` `OpenRouter` `PostgreSQL/SQLite`
 
 ---
 
-### 🤖 [codereview-bot](https://github.com/theprashantdev/codereview-bot)
-GitHub App that automatically reviews every pull request: detects bugs, security issues, performance problems, and style violations. Install once, review forever.
+### [smartmeet-ai](https://github.com/theprashantdev/smartmeet-ai)
+[![CI](https://github.com/theprashantdev/smartmeet-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/theprashantdev/smartmeet-ai/actions/workflows/ci.yml)
 
-**Tech:** TypeScript • GitHub API • OpenRouter API
+AI meeting assistant. Upload any audio file → Whisper transcribes it → LLM extracts structured action items with owners, key decisions, and open questions → optional email summary to attendees.
 
----
-
-### 🎤 [smartmeet-ai](https://github.com/theprashantdev/smartmeet-ai)
-AI meeting assistant: transcribes audio → extracts action items with owners → detects decisions → emails structured summary. No more manual meeting notes.
-
-**Tech:** Python • Whisper • FastAPI • React
+`Python` `FastAPI` `OpenAI Whisper` `React` `OpenRouter`
 
 ---
 
-### 💾 [codevault-ai](https://github.com/theprashantdev/codevault-ai)
-AI-powered code snippet manager with semantic search and smart tagging. Store, search, and retrieve code snippets using natural language.
+### [codereview-bot](https://github.com/theprashantdev/codereview-bot)
+[![CI](https://github.com/theprashantdev/codereview-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/theprashantdev/codereview-bot/actions/workflows/ci.yml)
 
-**Tech:** HTML • JavaScript • OpenRouter API  
-**[Live Demo ↗](https://codevault-ai-nu.vercel.app/)**
+GitHub App that automatically reviews every pull request. Uses GitHub App installation token auth, HMAC-verified webhooks, and an LLM to detect security vulnerabilities, bugs, performance issues, and style problems. Posts reviews with a quality score.
 
----
-
-## 🧠 Philosophy
-
-Most GitHub profiles show *what* you can build. Mine shows *how you think about building it*:
-
-- **Audit-first design:** Every system should be able to explain itself
-- **Real problems only:** No toy projects or tutorials — everything solves a specific pain point
-- **Production-ready code:** Proper error handling, logging, edge case coverage
-- **Documentation matters:** READMEs are product marketing, not afterthoughts
+`TypeScript` `Node.js` `Express` `Octokit` `OpenRouter`
 
 ---
 
-##  📫 Connect
+### [sqlmind](https://github.com/theprashantdev/sqlmind)
+[![CI](https://github.com/theprashantdev/sqlmind/actions/workflows/ci.yml/badge.svg)](https://github.com/theprashantdev/sqlmind/actions/workflows/ci.yml)
+
+Natural language → optimized SQL. Connects to any database, reads the schema, generates a correct SELECT query, validates it is read-only, executes it, and returns results. Write operations are blocked at the safety layer before reaching the database.
+
+`Python` `FastAPI` `SQLAlchemy` `OpenRouter` `PostgreSQL/SQLite`
+
+---
+
+### [codevault-ai](https://github.com/theprashantdev/codevault-ai) · [Live Demo ↗](https://codevault-ai-nu.vercel.app/)
+
+AI code evaluator. Paste any code snippet, get scored 0–100 on correctness, performance, and edge case handling with visual score bars and an AI feedback summary.
+
+`HTML` `Vanilla JS` `OpenRouter`
+
+---
+
+## Tech Stack
+
+| Layer | Tools |
+|---|---|
+| Languages | Python 3.11 · TypeScript · JavaScript · SQL |
+| AI/ML | OpenRouter API · OpenAI Whisper · GPT-4o |
+| Backend | FastAPI · Node.js · Express |
+| Frontend | React · Vanilla JS |
+| Databases | PostgreSQL · SQLite · MySQL |
+| DevOps | GitHub Actions · Docker · Vercel |
+| Testing | pytest · pytest-asyncio · Jest · ts-jest |
+
+---
+
+## How I Work
+
+- **Tests run in CI** — every project has a CI pipeline and a test suite that runs without external services
+- **Async-safe** — no blocking calls inside async handlers; Whisper runs in an executor, SQL runs via asyncpg
+- **Fail-fast on misconfiguration** — missing env vars crash at startup with a clear message, not silently at runtime
+- **Safety layers** — SQLMind blocks all write operations; codereview-bot verifies every webhook signature with HMAC
+- **Dockerized** — every backend ships with a Dockerfile
+
+---
+
+## Connect
 
 **GitHub:** [@theprashantdev](https://github.com/theprashantdev)  
-**LinkedIn:** [Prashant Raj](https://linkedin.com/in/theprashantdev)  
-**Location:** Patna, Bihar, India  
+**LinkedIn:** [linkedin.com/in/theprashantdev](https://linkedin.com/in/theprashantdev)  
+**Location:** Patna, Bihar, India
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=theprashantdev&color=5865F2&style=flat-square&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=theprashantdev&color=00e5ff&style=flat-square&label=Profile+Views" />
 </div>
