@@ -1,71 +1,73 @@
-# Prashant | Independent Developer
+# Prashant
 
-I build backend and full-stack applications with **Python and TypeScript**, with a focus on reliable event processing, controlled AI integrations, database safety and reproducible testing.
+Independent developer building reliable backend systems, controlled AI integrations, and developer tooling with **Python** and **TypeScript**.
 
-Based in India. Mathematics and Computing undergraduate. Open to remote backend, AI application engineering and full-stack roles, including paid internships.
+Based in India · Mathematics and Computing undergraduate · Open to remote backend, AI application engineering, and full-stack roles (including paid internships).
 
-## Selected engineering projects
+[LinkedIn](https://linkedin.com/in/theprashantdev) · [GitHub](https://github.com/theprashantdev)
 
-### [CodeReview Bot](https://github.com/theprashantdev/codereview-bot) — reliable event processing
+---
 
-GitHub App that processes signed pull-request webhooks and publishes advisory code reviews linked to the analyzed commit.
+## Flagship Project
 
-- Durable single-process job acceptance, delivery and logical-review deduplication, crash recovery, and reconciliation of uncertain external writes.
-- Validated model output and diff-grounded finding references; coverage limits are explicit.
-- **Try:** `npm run demo` after `npm ci`. The [CI run](https://github.com/theprashantdev/codereview-bot/actions/runs/52722191564) passed 70 tests, 12 offline scenarios, 7 deterministic evaluation fixtures and a Docker build.
+### [CodeVault AI](https://github.com/theprashantdev/codevault-ai) — Local-first JS & TS static inspection workbench
 
-`TypeScript` · `Node.js` · `GitHub Apps` · `Jest`
+**[Try the live workbench](https://codevault-ai-nu.vercel.app/)** · No API key required · Runs entirely in the browser
 
-### [Decision Audit Engine](https://github.com/theprashantdev/decision-audit-engine) — transactional integrity
+<a href="https://codevault-ai-nu.vercel.app/">
+  <img src="https://raw.githubusercontent.com/theprashantdev/codevault-ai/main/docs/media/demo-walkthrough.gif" alt="CodeVault AI live walkthrough showing local JavaScript inspection, line-linked AST findings, warning filtering, and before/after diff comparison" width="760" />
+</a>
 
-Python API for recording structured model decisions, configurable escalation and tamper-evident audit records.
+- Parses JavaScript (ES/JSX) and TypeScript (TS/TSX) locally with `@babel/parser`, linking findings to exact `line:column` positions alongside before/after finding deltas and JSON/Markdown exports.
+- Treats submitted code and optional consent-gated OpenRouter responses as untrusted text (zero `innerHTML`, memory-only API key, zero persistent storage, explicit findings-truncation disclosure).
+- **Stack:** `TypeScript` · `Vite` · `@babel/parser` · `Vitest` · `Playwright` · **Proof:** [source](https://github.com/theprashantdev/codevault-ai) · [main CI](https://github.com/theprashantdev/codevault-ai/actions/runs/52752251390)
 
-- Serialized SQLite appends, hash-chain verification, externally retained checkpoint verification, database migrations and API-key access control.
-- Tests concurrent writes, rollback, tampering and history truncation. A hash chain is not an immutable log.
-- **Try:** `python -m scripts.demo_offline`. The [CI run](https://github.com/theprashantdev/decision-audit-engine/actions/runs/52747292320) passed 54 tests, the offline demo, migrations and Docker build.
+---
 
-`Python` · `Starlette` · `SQLAlchemy` · `Alembic` · `SQLite`
+## Engineering Projects
 
-### [SQLMind](https://github.com/theprashantdev/sqlmind) — controlled SQL execution
+### [CodeReview Bot](https://github.com/theprashantdev/codereview-bot) — Reliable webhook event processing
 
-Natural-language-to-SQL service for configured SQLite sources, with explicit validation and bounded execution.
+GitHub App webhook receiver and background worker publishing advisory, commit-pinned `COMMENT` reviews grounded in visible diff hunks.
 
-- Positive SQL AST validation backed by SQLite read-only connections, an authorizer, restricted functions and actual query cancellation.
-- A deterministic offline provider supports result-set evaluation without credentials; generated SQL is treated as untrusted.
-- **Try:** `python -m demo.offline_demo` and `python -m eval.runner`. The [CI run](https://github.com/theprashantdev/sqlmind/actions/runs/52743506920) passed 23 tests, 10 demo scenarios, 10 evaluation cases and a Docker build.
+- Atomic single-node job storage (`FileJobStore`), HMAC-SHA256 ingress verification, delivery & logical-review deduplication, trusted `BOT_LOGIN` reconciliation, and `SIGKILL`-tested crash recovery.
+- **Stack:** `TypeScript` · `Node.js` · `GitHub Apps` · `Zod` · `Jest` · `Docker`
+- **Quick start:** `npm ci && npm run demo` · **Proof:** [main CI #52765794933](https://github.com/theprashantdev/codereview-bot/actions/runs/52765794933) (81 tests, 12 offline scenarios, 7 eval fixtures, Docker build)
 
-`Python` · `FastAPI` · `SQLite` · `SQLGlot` · `pytest`
+### [SQLMind](https://github.com/theprashantdev/sqlmind) — Controlled read-only SQL execution
 
-### [SmartMeet AI](https://github.com/theprashantdev/smartmeet-ai) — full-stack application delivery
+Natural-language-to-SQL service for allowlisted SQLite sources combining positive `sqlglot` AST validation with database-level read-only enforcement and real VM query cancellation.
 
-Meeting intelligence workspace with a React frontend, validated uploads, structured extraction, persistent meeting records and report export.
+- Rejects caller-supplied DB URLs, enforces default-deny SQLite `set_authorizer()`, cancels expensive queries via `set_progress_handler()`, caps `rows` response bytes from the first row, and ships a deterministic offline evaluation harness.
+- **Stack:** `Python` · `FastAPI` · `SQLite` · `SQLGlot` · `pytest` · `Docker`
+- **Quick start:** `python -m demo.offline_demo && python -m eval.runner` · **Proof:** [main CI #52765778672](https://github.com/theprashantdev/sqlmind/actions/runs/52765778672) (31 tests, 10 demo scenarios, 10 eval cases, `pip-audit`, Docker build on Python 3.14)
 
-- Bounded multipart input, explicit transcript coverage, validated output, opt-in email and same-origin frontend/API container serving.
-- Credential-free mode uses a bundled synthetic recording rather than inventing transcripts for arbitrary audio.
-- **Try:** the single-container quick start in the repository README. The [CI run](https://github.com/theprashantdev/smartmeet-ai/actions/runs/52751368425) passed 16 backend tests, 4 frontend tests and real Chromium tests against a running Docker container with clean shutdown.
+### [Decision Audit Engine](https://github.com/theprashantdev/decision-audit-engine) — Tamper-evident decision logging
 
-`Python` · `Starlette` · `React` · `TypeScript` · `Docker` · `Playwright`
+Python API for structured decision recording, explicit escalation thresholds (honoring `0.0`), serialized SQLite SHA-256 hash chaining, and externally retained checkpoint verification.
 
-### [CodeVault AI](https://github.com/theprashantdev/codevault-ai) — local-first developer tooling
+- Constant-time API-key auth, strict JSON and provider schema validation, privacy-minimized prompt digests by default, and Alembic migrations tested against rollback and history truncation.
+- **Stack:** `Python` · `Starlette` · `SQLAlchemy` · `Alembic` · `SQLite` · `Docker`
+- **Quick start:** `python -m scripts.demo_offline` · **Proof:** [main CI #52747292320](https://github.com/theprashantdev/decision-audit-engine/actions/runs/52747292320) (54 tests, migration cycle, offline demo, `pip-audit`, Docker build)
 
-[Try the hosted workbench](https://codevault-ai-nu.vercel.app/) (no API key required for local inspection and comparison).
+### [SmartMeet AI](https://github.com/theprashantdev/smartmeet-ai) — Full-stack meeting intelligence workspace
 
-Browser workbench for deterministic JavaScript/TypeScript static inspection, line-linked findings, before/after comparison and report exports.
+React + Starlette single-container workspace with bounded audio uploads, SHA-256-matched offline sample playback, strict structured extraction, transcript coverage disclosure, and Markdown/JSON export.
 
-- AST-based advisory rules, inert rendering of untrusted code, session-only optional AI credentials, and legacy browser-storage cleanup.
-- **Try:** `npm ci && npm run dev`; load a bundled sample without an API key. The [CI run](https://github.com/theprashantdev/codevault-ai/actions/runs/52752251390) passed 35 unit/integration tests and 12 desktop/mobile browser tests.
+- Deletes temp files in `finally`, keeps unknown owners/deadlines as *Not stated*, rejects arbitrary audio in offline mode instead of inventing transcripts, and disables email in unauthenticated demo mode.
+- **Stack:** `Python` · `Starlette` · `React` · `TypeScript` · `Playwright` · `Docker`
+- **Proof:** [main CI #52751368425](https://github.com/theprashantdev/smartmeet-ai/actions/runs/52751368425) (16 backend tests, 4 frontend tests, Chromium E2E against live container, clean `SIGTERM` exit `0`)
 
-`TypeScript` · `Vite` · `Babel parser` · `Vitest` · `Playwright`
+---
 
-## Engineering approach
+## How I Build
 
-- Treat external input and model responses as untrusted; enforce limits and validate at application boundaries.
-- Prefer recoverable failure states and explicit limitations to optimistic guarantees.
-- Test real persistence, failure paths, clean installs and browser workflows where applicable.
-- Use AI-assisted development alongside source review, automated regression tests and reproducible CI evidence.
+- Treat external inputs and LLM outputs as untrusted: enforce explicit bounds, strict schemas, and safe rendering at boundaries.
+- Prefer recoverable failure states, real integration tests, and honest limitation notes over optimistic claims.
+- Use AI-assisted development alongside direct source review, automated regression tests, and reproducible CI verification.
 
-The linked main-branch CI runs were verified on December 30, 2026. Offline fixtures demonstrate pipeline behavior, not real-model accuracy. These are independent engineering projects, not claims of commercial adoption, enterprise compliance or production certification. Broader deployment and live-provider limitations are documented in each repository.
+<sub>Main-branch CI runs above were verified on December 30, 2026. Offline modes test deterministic pipeline behavior, not real-model accuracy. Detailed limitations and live-provider boundaries are documented in each repository.</sub>
 
-## Contact
+---
 
 [LinkedIn](https://linkedin.com/in/theprashantdev) · [GitHub](https://github.com/theprashantdev)
