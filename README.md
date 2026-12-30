@@ -48,6 +48,8 @@ Meeting intelligence workspace with a React frontend, validated uploads, structu
 
 ### [CodeVault AI](https://github.com/theprashantdev/codevault-ai) — local-first developer tooling
 
+[Try the hosted workbench](https://codevault-ai-nu.vercel.app/) (no API key required for local inspection and comparison).
+
 Browser workbench for deterministic JavaScript/TypeScript static inspection, line-linked findings, before/after comparison and report exports.
 
 - AST-based advisory rules, inert rendering of untrusted code, session-only optional AI credentials, and legacy browser-storage cleanup.
